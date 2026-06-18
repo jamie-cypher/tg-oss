@@ -37,7 +37,7 @@
     "cypress": "^14.1.0",
     "cypress-real-events": "^1.14.0",
     "cypress-vite": "^1.6.0",
-    "esbuild": "^0.25.0",
+    "esbuild": "^0.28.1",
     "eslint": "~8.53.0",
     "eslint-config-prettier": "9.0.0",
     "eslint-plugin-cypress": "^2.15.1",
